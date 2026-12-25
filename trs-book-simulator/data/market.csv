@@ -1,4 +1,0 @@
-ticker,price,volatility,bank_funding_spread,lending_fee,market_borrow_fee
-ALPHA,100,0.30,0.0020,0.0010,0.0040
-BETA,50,0.25,0.0020,0.0010,0.0030
-GAMMA,20,0.60,0.0025,0.0300,0.0400

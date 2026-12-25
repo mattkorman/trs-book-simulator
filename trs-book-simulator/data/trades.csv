@@ -1,5 +1,0 @@
-client,ticker,side,quantity,initial_price,spread,borrow_fee,dividend_pct
-Fund A,ALPHA,long,100000,100,0.0045,0,1.0
-Fund B,ALPHA,short,40000,100,0,0.0075,1.0
-Fund C,BETA,long,200000,50,0.0040,0,0.95
-Fund D,GAMMA,short,150000,20,0,0.0500,1.0
