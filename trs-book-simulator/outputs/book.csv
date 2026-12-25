@@ -1,0 +1,4 @@
+ticker,long_qty,short_qty,matched_qty,net_qty,long_revenue,short_revenue,internalised_revenue,total_revenue
+ALPHA,100000,40000,40000,60000,5249.999999999999,0.0,12000.0,17250.0
+BETA,200000,0,0,200000,7500.0,-0.0,0.0,7500.0
+GAMMA,0,150000,0,-150000,0.0,7500.000000000002,0.0,7500.000000000002
